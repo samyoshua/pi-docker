@@ -1,6 +1,6 @@
 # pi-docker
 
-A minimal Docker wrapper for [`@mariozechner/pi-coding-agent`](https://www.npmjs.com/package/@mariozechner/pi-coding-agent) so you can run `pi` against any local project without installing Node or the agent on your host.
+A minimal Docker wrapper for [`@mariozechner/pi-coding-agent`](https://www.npmjs.com/package/@mariozechner/pi-coding-agent) so you can run `pi` against any local project without installing Node or the agent on your host. The docker image also includes python (and uv) for pi-agent to use.
 
 ## Files
 
